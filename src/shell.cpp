@@ -98,8 +98,8 @@ class Shell {
         if (!*cmd) return 0;
         char path[LEN]; File f;
         if (str_eq(cmd, "help")) print("help ls cd pwd cat echo history clear reboot halt\n"
-                                       "cesta args]  entries  reload  set klic hodnota|boot [number|path args]  entries  reload  set key value|cesta args]  entries  reload  set klic hodnota\n"
-                                       "a ; b   a && b   $?   Tab, sipky, Ctrl+C, Ctrl+L\n");
+                                       "boot [number | path args]   entries   reload   set key value\n"
+                                       "a ; b   a && b   echo $?   Tab, arrows, Ctrl+C, Ctrl+L\n");
         else if (str_eq(cmd, "echo")) { if (str_eq(arg, "$?")) print_num(status); else print(arg); print("\n"); }
         else if (str_eq(cmd, "pwd")) { print(cwd); print("\n"); }
         else if (str_eq(cmd, "clear")) con_clear();
